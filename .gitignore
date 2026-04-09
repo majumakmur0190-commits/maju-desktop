@@ -1,1 +1,13 @@
-/test/
+test/
+aplikasi web/
+__pycache__/
+
+# WebView2 (PENTING)
+*.WebView2/
+EBWebView/
+
+# Cache
+Cache/
+GPUCache/
+Code Cache/
+*.log
