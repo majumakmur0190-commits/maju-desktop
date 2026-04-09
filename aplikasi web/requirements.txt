@@ -1,0 +1,4 @@
+Tkinter
+pywebview
+json
+os
